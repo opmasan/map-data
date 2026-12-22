@@ -1,7 +1,7 @@
 {
   "source": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
   "source_last_modified": "Tue, 22 Dec 2026 12:04:47 GMT",
-  "built_at": "2026-12-22T14:18:05Z",
+  "built_at": "2026-12-22T14:18:59Z",
   "total": 18229,
   "per_state": {
     "AK": 210,
@@ -74,6 +74,7 @@
     "url": "Site Web Address",
     "location_type": "Health Center Location Type Description",
     "site_type": "Health Center Service Delivery Site Location Setting Description",
+    "hcc_type": "Health Center Type Description",
     "health_center": "Health Center Name",
     "lat": "Geocoding Artifact Address Primary Y Coordinate",
     "lon": "Geocoding Artifact Address Primary X Coordinate"
