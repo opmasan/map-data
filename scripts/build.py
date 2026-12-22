@@ -27,8 +27,9 @@ FIELDS = {
     "phone": ["Site Telephone Number", "Site Phone Number"],
     "url": ["Site Web Address", "Site Website"],
     "location_type": ["Health Center Location Type Description"],
-    "site_type": ["Health Center Service Delivery Site Location Setting Description",
-                  "Health Center Type Description"],
+    "site_type": ["Health Center Service Delivery Site Location Setting Description"],
+    # The live map colours "Administrative" sites by this field (HCC_TYP_DESC in the API).
+    "hcc_type": ["Health Center Type Description"],
     "health_center": ["Health Center Name"],
     "lat": ["Geocoding Artifact Address Primary Y Coordinate", "Latitude"],
     "lon": ["Geocoding Artifact Address Primary X Coordinate", "Longitude"],
