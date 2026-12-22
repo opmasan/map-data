@@ -1,4 +1,4 @@
-# map-data
+# us-health-centers-weekly
 
 Weekly cached copy of HRSA health center service delivery sites.
 
@@ -11,4 +11,4 @@ Weekly cached copy of HRSA health center service delivery sites.
   15,000 active sites, or fewer than 90% of the previous total. The workflow commits only when data changed.
 
 The files are public and can be read via jsDelivr, for example
-`https://cdn.jsdelivr.net/gh/opmasan/map-data@main/data/meta.json`.
+`https://cdn.jsdelivr.net/gh/opmasan/us-health-centers-weekly@main/data/meta.json`.
