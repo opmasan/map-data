@@ -28,7 +28,7 @@ FIELDS = {
     "url": ["Site Web Address", "Site Website"],
     "location_type": ["Health Center Location Type Description"],
     "site_type": ["Health Center Service Delivery Site Location Setting Description"],
-    # The live map colours "Administrative" sites by this field (HCC_TYP_DESC in the API).
+    # Same as HCC_TYP_DESC in the HRSA API; "Administrative" marks admin sites.
     "hcc_type": ["Health Center Type Description"],
     "health_center": ["Health Center Name"],
     "lat": ["Geocoding Artifact Address Primary Y Coordinate", "Latitude"],

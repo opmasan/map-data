@@ -17,7 +17,7 @@ jobs:
         id: dl
         run: |
           URL="https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv"
-          curl -fsSL --retry 4 --retry-delay 15 --retry-all-errors -A "fqhc-map-data weekly copy" -D headers.txt -o sites.csv "$URL"
+          curl -fsSL --retry 4 --retry-delay 15 --retry-all-errors -A "map-data weekly copy" -D headers.txt -o sites.csv "$URL"
           echo "last_modified=$(grep -i '^last-modified:' headers.txt | cut -d' ' -f2- | tr -d '\r')" >> "$GITHUB_OUTPUT"
           ls -l sites.csv
           head -c 600 sites.csv; echo

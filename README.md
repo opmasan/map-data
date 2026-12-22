@@ -1,6 +1,6 @@
-# fqhc-map-data
+# map-data
 
-Weekly cached copy of HRSA health center sites for the Proactive FQHC map.
+Weekly cached copy of HRSA health center service delivery sites.
 
 - Source: HRSA bulk file `Health_Center_Service_Delivery_and_LookAlike_Sites.csv` (data.hrsa.gov).
 - `.github/workflows/weekly.yml` runs every Monday at 06:00 UTC, and on demand (Actions → Run workflow).
@@ -10,4 +10,5 @@ Weekly cached copy of HRSA health center sites for the Proactive FQHC map.
 - Safety: the build stops and keeps the old files if a required column is missing, if there are fewer than
   15,000 active sites, or fewer than 90% of the previous total. The workflow commits only when data changed.
 
-Not wired into the site yet: the repository is private, so visitors' browsers cannot read it directly.
+The files are public and can be read via jsDelivr, for example
+`https://cdn.jsdelivr.net/gh/opmasan/map-data@main/data/meta.json`.
